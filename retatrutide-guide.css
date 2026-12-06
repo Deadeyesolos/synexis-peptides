@@ -1,0 +1,661 @@
+/* Retatrutide research guide — uses the Synexis tokens in styles.css */
+
+.guide-hero {
+  padding: 72px 20px 36px;
+  text-align: center;
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.12) 0%, var(--bg-dark) 100%);
+  border-bottom: 1px solid var(--border);
+}
+
+.guide-kicker {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary-light);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.guide-hero h1 {
+  font-size: clamp(34px, 5vw, 52px);
+  color: var(--text-white);
+  margin-bottom: 14px;
+  letter-spacing: -0.5px;
+}
+
+.guide-lead {
+  max-width: 720px;
+  margin: 0 auto 18px;
+  color: var(--text-muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.guide-meta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  color: var(--text-dim);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.guide-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.guide {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 36px 20px 80px;
+}
+
+.guide a {
+  color: var(--primary-light);
+}
+
+.guide a:hover {
+  color: #fff;
+}
+
+.guide-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.guide-jump a {
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.guide-jump a:hover {
+  color: var(--text-white);
+  border-color: var(--border-hover);
+}
+
+.warning-box {
+  background: rgba(239, 68, 68, 0.05);
+  border: 1px solid rgba(239, 68, 68, 0.22);
+  border-radius: var(--radius-lg);
+  padding: 22px 22px;
+  margin-bottom: 36px;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.warning-box > i {
+  color: #ef4444;
+  font-size: 22px;
+  margin-top: 2px;
+}
+
+.warning-box h2 {
+  color: #fca5a5;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.warning-box p {
+  color: var(--text-light);
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin: 0 0 8px;
+}
+
+.warning-box p:last-child {
+  margin-bottom: 0;
+}
+
+.guide-section {
+  margin-bottom: 42px;
+}
+
+.guide-section h2 {
+  font-size: 26px;
+  color: var(--text-white);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.guide-section h2 i {
+  color: var(--primary);
+  font-size: 20px;
+}
+
+.section-intro {
+  color: var(--text-muted);
+  font-size: 15.5px;
+  line-height: 1.75;
+  margin-bottom: 18px;
+  max-width: 78ch;
+}
+
+.stat-grid,
+.dose-grid,
+.mech-grid,
+.supply-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.stat-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.dose-grid,
+.mech-grid,
+.supply-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.stat-tile,
+.dose-tile,
+.mech-card,
+.supply-card,
+.panel,
+.safety-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+}
+
+.stat-tile {
+  padding: 18px 16px 16px;
+  border-top: 3px solid var(--primary);
+  min-width: 0;
+}
+
+.stat-value {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(26px, 2.4vw, 34px);
+  color: var(--text-white);
+  letter-spacing: -0.6px;
+  line-height: 1.1;
+}
+
+.stat-label {
+  color: var(--text-light);
+  font-size: 14px;
+  font-weight: 600;
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.stat-detail,
+.cite,
+.fine {
+  color: var(--text-muted);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.cite {
+  margin-top: 10px;
+}
+
+.panel {
+  padding: 22px;
+  margin-top: 16px;
+}
+
+.panel h3,
+.safety-box h3 {
+  color: var(--text-white);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.panel p,
+.safety-box p,
+.mech-card p,
+.dose-tile p,
+.supply-card p {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin: 0 0 10px;
+}
+
+.steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 14px;
+  align-items: start;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.steps .num {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--primary-dim);
+  border: 1px solid rgba(59, 130, 246, 0.28);
+  color: var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+.steps strong,
+.panel strong,
+.safety-box strong,
+.mech-card strong {
+  color: var(--text-light);
+}
+
+.note-line {
+  margin-top: 14px;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.math-layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.syringe-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 20px 18px 16px;
+}
+
+.syringe {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin: 8px 0 6px;
+}
+
+.syringe-flange {
+  width: 10px;
+  height: 54px;
+  border-radius: 3px 0 0 3px;
+  background: #334155;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.syringe-barrel {
+  position: relative;
+  flex: 1;
+  height: 46px;
+  border: 2px solid rgba(226, 232, 240, 0.55);
+  border-left: none;
+  border-radius: 0 4px 4px 0;
+  background: #080c17;
+  overflow: hidden;
+}
+
+.syringe-dose {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 10%;
+  background: linear-gradient(180deg, rgba(96, 165, 250, 0.85), rgba(59, 130, 246, 0.45));
+}
+
+.syringe-scale {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  pointer-events: none;
+}
+
+.syringe-scale li {
+  width: 1px;
+  height: 8px;
+  background: rgba(226, 232, 240, 0.4);
+}
+
+.syringe-scale li:nth-child(odd) {
+  height: 14px;
+  background: rgba(226, 232, 240, 0.8);
+}
+
+.syringe-labels {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0 52px 0 10px;
+  color: var(--text-dim);
+  font-size: 11px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.syringe-hub {
+  width: 8px;
+  height: 16px;
+  background: #64748b;
+}
+
+.syringe-needle {
+  width: 42px;
+  height: 2px;
+  background: #cbd5e1;
+}
+
+.syringe-caption {
+  color: var(--text-muted);
+  font-size: 13px;
+  line-height: 1.55;
+  margin-top: 8px;
+}
+
+.working {
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  color: var(--text-light);
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 0 12px;
+}
+
+.working span {
+  display: block;
+}
+
+.ref-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  margin-top: 8px;
+}
+
+.ref-table th,
+.ref-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+}
+
+.ref-table th {
+  color: var(--text-dim);
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.ref-table td:first-child,
+.ref-table td:last-child {
+  color: var(--text-light);
+  font-variant-numeric: tabular-nums;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.supply-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+  min-width: 0;
+}
+
+.supply-card:hover {
+  color: inherit;
+  border-color: var(--border-hover);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.supply-card img,
+.supply-icon {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  background: #0b1020;
+  border-radius: var(--radius);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 14px;
+  padding: 12px;
+}
+
+.supply-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-light);
+  font-size: 36px;
+}
+
+.supply-card h3 {
+  color: var(--text-white);
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.supply-price {
+  color: var(--text-white);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.supply-card .go {
+  margin-top: auto;
+  color: var(--primary-light);
+  font-size: 13px;
+  font-weight: 600;
+  padding-top: 10px;
+}
+
+.mech-card {
+  padding: 18px 16px;
+}
+
+.mech-card h3 {
+  color: var(--text-white);
+  font-size: 16px;
+  margin-bottom: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.mech-card h3 i {
+  color: var(--primary-light);
+}
+
+.safety-box {
+  padding: 22px;
+  border-color: rgba(245, 158, 11, 0.28);
+  background: rgba(245, 158, 11, 0.05);
+}
+
+.safety-box h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.safety-box h3 i {
+  color: #f59e0b;
+}
+
+.safety-box ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.safety-box li {
+  margin-bottom: 10px;
+}
+
+.safety-box li:last-child {
+  margin-bottom: 0;
+}
+
+.guide .faq-list {
+  margin-top: 4px;
+}
+
+.guide .faq-item.active .faq-answer {
+  max-height: 720px;
+}
+
+.guide .faq-answer p {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.source-list {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.source-list li {
+  margin-bottom: 12px;
+}
+
+/* Removable human-dosing block. Styles stay harmless if the script is deleted. */
+.decision-banner {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.45);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  margin-bottom: 16px;
+  color: var(--text-light);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.decision-banner strong {
+  color: #fbbf24;
+}
+
+.decision-banner code {
+  font-size: 12.5px;
+  color: #fde68a;
+}
+
+.dose-tile {
+  padding: 18px 16px;
+  border-top: 3px solid var(--accent);
+}
+
+.dose-tile h3 {
+  color: var(--text-white);
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.dose-tile .dose-range {
+  color: var(--primary-light);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.dose-tile ul {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dose-tile li {
+  margin-bottom: 6px;
+}
+
+.dose-tile strong {
+  color: var(--text-light);
+}
+
+@media (max-width: 980px) {
+  .stat-grid,
+  .dose-grid,
+  .mech-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .math-layout,
+  .two-col,
+  .supply-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .guide-hero {
+    padding: 48px 16px 28px;
+  }
+  .stat-grid,
+  .dose-grid,
+  .mech-grid {
+    grid-template-columns: 1fr;
+  }
+  .guide-section h2 {
+    font-size: 22px;
+  }
+  .warning-box {
+    flex-direction: column;
+  }
+  .syringe-labels {
+    padding-right: 46px;
+    font-size: 10px;
+  }
+}
