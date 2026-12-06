@@ -216,6 +216,43 @@
     margin-bottom: 14px;
 }
 
+.research-guide-callout {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 24px;
+    padding: 14px 16px;
+    border-radius: var(--radius);
+    border: 1px solid rgba(59, 130, 246, 0.28);
+    background: var(--primary-dim);
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+.research-guide-callout strong {
+    display: block;
+    color: var(--text-white);
+    font-size: 14.5px;
+    margin-bottom: 3px;
+}
+
+.research-guide-callout small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 12.5px;
+    line-height: 1.45;
+}
+
+.research-guide-callout i:last-child {
+    margin-left: auto;
+    color: var(--primary-light);
+}
+
+.research-guide-callout:hover {
+    border-color: var(--primary);
+    color: var(--text-white);
+}
+
 /* Science Table */
 .detail-science {
     margin-bottom: 28px;
@@ -510,6 +547,11 @@
     font-size: 14px;
     line-height: 1.85;
     margin-bottom: 14px;
+}
+
+.tab-content a {
+    color: var(--primary-light);
+    font-weight: 600;
 }
 
 .tab-content h4 {
